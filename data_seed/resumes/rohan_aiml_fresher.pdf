@@ -1,0 +1,119 @@
+%PDF-1.4
+%‚„œ”
+1 0 obj << /Type /Catalog /Pages 2 0 R >> endobj
+2 0 obj << /Type /Pages /Kids [3 0 R] /Count 1 >> endobj
+3 0 obj << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 4 0 R /F2 5 0 R >> >> /Contents 6 0 R >> endobj
+4 0 obj << /Type /Font /Subtype /Type1 /BaseFont /Helvetica >> endobj
+5 0 obj << /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >> endobj
+6 0 obj << /Length 2627 >>
+stream
+BT
+/F2 16 Tf
+1 0 0 1 50 760.0 Tm
+(Rohan Kulkarni) Tj
+/F1 9.5 Tf
+1 0 0 1 50 739.5 Tm
+(rohan.kulkarni.demo@example.com | +91-98000-33303 | Pune, India |) Tj
+/F1 9.5 Tf
+1 0 0 1 50 726.8 Tm
+(github.com/rohan-genai-demo) Tj
+/F1 9.5 Tf
+1 0 0 1 50 714.1 Tm
+(Target Role: Generative AI Engineer) Tj
+/F2 11 Tf
+1 0 0 1 50 690.2 Tm
+(PROFESSIONAL SUMMARY) Tj
+/F1 9.5 Tf
+1 0 0 1 50 674.7 Tm
+(B.Tech AI & Data Science graduate focused on Generative AI, Retrieval-Augmented) Tj
+/F1 9.5 Tf
+1 0 0 1 50 662.0 Tm
+(Generation \(RAG\), LangChain, embeddings, and FAISS vector search. Experienced with) Tj
+/F1 9.5 Tf
+1 0 0 1 50 649.3 Tm
+(Python, scikit-learn, FastAPI, and Streamlit deployment.) Tj
+/F2 11 Tf
+1 0 0 1 50 625.4 Tm
+(TECHNICAL SKILLS) Tj
+/F1 9.5 Tf
+1 0 0 1 50 609.9 Tm
+(Python, LLMs, LangChain, RAG, Embeddings, FAISS, Prompt Engineering, Streamlit,) Tj
+/F1 9.5 Tf
+1 0 0 1 50 597.2 Tm
+(Scikit-learn, Pandas, FastAPI, Git, Guardrails) Tj
+/F2 11 Tf
+1 0 0 1 50 573.3 Tm
+(EXPERIENCE) Tj
+/F1 9.5 Tf
+1 0 0 1 50 557.8 Tm
+(AI Engineering Intern | NovaLabs AI \(Jan 2026 - Apr 2026\)) Tj
+/F1 9.5 Tf
+1 0 0 1 50 545.1 Tm
+(- Built document-loading and chunking pipelines for PDF and DOCX knowledge bases.) Tj
+/F1 9.5 Tf
+1 0 0 1 50 532.4 Tm
+(- Prototyped a RAG Q&A assistant using LangChain, Gemini API, and FAISS with source) Tj
+/F1 9.5 Tf
+1 0 0 1 50 519.7 Tm
+(citations.) Tj
+/F1 9.5 Tf
+1 0 0 1 50 507.0 Tm
+(- Added prompt-injection and off-topic safety guardrails before every LLM call.) Tj
+/F2 11 Tf
+1 0 0 1 50 483.1 Tm
+(PROJECTS) Tj
+/F1 9.5 Tf
+1 0 0 1 50 467.6 Tm
+(Academic Policy Assistant \(Python, LangChain, FAISS, Streamlit\)) Tj
+/F1 9.5 Tf
+1 0 0 1 50 454.9 Tm
+(- Indexed 120+ handbook pages and achieved 90% retrieval hit rate on 20 evaluation) Tj
+/F1 9.5 Tf
+1 0 0 1 50 442.2 Tm
+(queries.) Tj
+/F1 9.5 Tf
+1 0 0 1 50 429.5 Tm
+(- Enforced strict grounding so out-of-scope questions return polite refusals.) Tj
+/F1 9.5 Tf
+1 0 0 1 50 416.8 Tm
+(Spam & Ticket Classifier \(Python, Scikit-learn, FastAPI\)) Tj
+/F1 9.5 Tf
+1 0 0 1 50 404.1 Tm
+(- Trained TF-IDF + Logistic Regression baseline with 0.93 F1 score and exposed REST) Tj
+/F1 9.5 Tf
+1 0 0 1 50 391.4 Tm
+(endpoint.) Tj
+/F2 11 Tf
+1 0 0 1 50 367.5 Tm
+(EDUCATION) Tj
+/F1 9.5 Tf
+1 0 0 1 50 352.0 Tm
+(B.Tech in Artificial Intelligence & Data Science | Pune Institute of Computer) Tj
+/F1 9.5 Tf
+1 0 0 1 50 339.3 Tm
+(Technology \(2022 - 2026\) | CGPA: 8.9/10) Tj
+/F2 11 Tf
+1 0 0 1 50 315.4 Tm
+(CERTIFICATIONS) Tj
+/F1 9.5 Tf
+1 0 0 1 50 299.9 Tm
+(DeepLearning.AI LangChain for LLM Application Development \(2025\)) Tj
+/F1 9.5 Tf
+1 0 0 1 50 287.2 Tm
+(AWS Cloud Practitioner Essentials \(2026\)) Tj
+ET
+endstream
+endobj
+xref
+0 7
+0000000000 65535 f 
+0000000015 00000 n 
+0000000064 00000 n 
+0000000121 00000 n 
+0000000257 00000 n 
+0000000327 00000 n 
+0000000402 00000 n 
+trailer << /Size 7 /Root 1 0 R >>
+startxref
+3081
+%%EOF
