@@ -19,10 +19,10 @@ from typing import Optional
 
 from pydantic import BaseModel, Field
 
-from src.config import BASE_DIR
-from src.llm import extract_response_text, get_llm
-from src.parsing.resume_parser import ResumeProfile
-from src.safety.guardrails import check_input_safety
+from backend.config import BASE_DIR
+from backend.llm import extract_response_text, get_llm
+from backend.parsing.resume_parser import ResumeProfile
+from backend.safety.guardrails import check_input_safety
 
 CATALOG_JSON = BASE_DIR / "data_seed" / "resume_templates" / "catalog.json"
 

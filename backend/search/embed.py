@@ -18,15 +18,15 @@ from langchain_core.documents import Document
 if TYPE_CHECKING:
     import pandas as pd
 
-from src.config import (
+from backend.config import (
     JOBS_FAISS_DIR,
     MENTOR_FAISS_DIR,
     ensure_runtime_dirs,
     resolve_career_notes_dirs,
     resolve_jobs_csv,
 )
-from src.llm import get_embeddings
-from src.parsing.loader import chunk_text, load_markdown_notes
+from backend.llm import get_embeddings
+from backend.parsing.loader import chunk_text, load_markdown_notes
 
 REQUIRED_JOB_COLUMNS = {"title", "company", "skills", "description"}
 

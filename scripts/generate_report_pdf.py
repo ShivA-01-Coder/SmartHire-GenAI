@@ -14,20 +14,19 @@ ROOT = Path(__file__).resolve().parent.parent
 if str(ROOT) not in sys.path:
     sys.path.insert(0, str(ROOT))
 
-from src.config import EVAL_REPORT_MD, FINAL_REPORT_PDF, REPORTS_DIR, SEED_JOBS_CSV
+from backend.config import EVAL_REPORT_MD, FINAL_REPORT_PDF, REPORTS_DIR, SEED_JOBS_CSV
 
 REPORT_SECTIONS: list[tuple[str, list[str]]] = [
     (
-        "Project Metadata (Edit Before Final Submission)",
+        "Project Metadata",
         [
             "Project Title: SmartHire GenAI - Resume Matching & AI Career Mentor",
-            "Student Name(s): [Your Name / Team Member Names]",
-            "Roll Number(s): [Your Roll Number(s)]",
-            "Project Guide: [Your Guide / Faculty Name]",
-            "Institution / Department: [Your College / Department]",
+            "Student Name: Kale Shiva",
+            "Roll Number: 23WJ1A04A1",
+            "Department: Guru Nanak Institute's Technical Campus",
             f"Report Date: {dt.date.today().isoformat()}",
-            "GitHub Repository: [Add your GitHub repo link here]",
-            "Streamlit Live URL: [Add your deployed Streamlit Cloud URL here]",
+            "GitHub Repository: https://github.com/ShivA-01-Coder/SmartHire-GenAI",
+            "Streamlit Live URL: https://smarthire-genai-r.streamlit.app/",
         ],
     ),
     (
@@ -44,29 +43,31 @@ REPORT_SECTIONS: list[tuple[str, list[str]]] = [
         ],
     ),
     (
-        "2. Modules Implemented (All 6 Core + 3 Stretch Goals)",
+        "2. Modules Implemented (All 6 Core + Stretch Goals)",
         [
-            "Module 1 - Resume Parser (src/parsing/loader.py, resume_parser.py): Loads PDF/DOCX files, "
+            "Module 1 - Resume Parser (backend/parsing/loader.py, resume_parser.py): Loads PDF/DOCX files, "
             "chunks text with RecursiveCharacterTextSplitter, sends to Gemini with a strict JSON prompt, "
             "and validates output against the ResumeProfile Pydantic schema with retry and caching.",
-            "Module 2 - Semantic Job Search (src/search/embed.py, job_search.py): Embeds pre-collected "
+            "Module 2 - Semantic Job Search (backend/search/embed.py, job_search.py): Embeds pre-collected "
             "Naukri/LinkedIn-style job descriptions (no live scraping) into FAISS using Gemini embeddings "
-            "and returns top-N ranked matches with normalized similarity scores and skill-gap breakdowns.",
-            "Module 3 - CV Improvement Generator (src/generate/prompts.py, cv_suggestions.py): Versioned "
-            "prompt library producing missing skills, weak-to-strong bullet rewrites, ATS keywords, "
-            "rewritten summary, and a prioritized action plan.",
-            "Module 4 - AI Career Mentor RAG (src/mentor/rag_chain.py): LangChain RAG chatbot grounded "
-            "in 8 curated career roadmaps/guides plus the job corpus FAISS index, enforcing strict "
+            "and returns top-N ranked matches with normalized similarity scores, release dates, and skill-gap breakdowns.",
+            "Module 3 - CV Improvement Generator (backend/generate/prompts.py, cv_suggestions.py, "
+            "ats_analyzer.py, resume_builder.py): Versioned prompt library producing missing skills, "
+            "weak-to-strong bullet rewrites, ATS keywords, rewritten summary, cover letter generation, "
+            "local 0-100 ATS scorecard, and ATS-friendly PDF/DOCX/LaTeX resume builder.",
+            "Module 4 - AI Career Mentor RAG (backend/mentor/rag_chain.py): Streaming LangChain RAG chatbot "
+            "grounded in 9 curated career roadmaps/guides plus the job corpus FAISS index, enforcing strict "
             "grounding and refusing out-of-context questions.",
-            "Module 5 - Guardrails Layer (src/safety/guardrails.py): Pre-LLM validation checking input "
+            "Module 5 - Guardrails Layer (backend/safety/guardrails.py): Pre-LLM validation checking input "
             "length, empty submissions, prompt-injection patterns, unsafe/fraudulent requests, PII "
             "masking (Aadhaar/SSN/card patterns), and career-scope filtering for the mentor.",
-            "Module 6 - Streamlit Portal & Deploy (app/streamlit_app.py): Section-based UI with "
-            "clickable Home cards, sidebar navigation, API key setup guide, auto-build FAISS fallback, "
-            "and Streamlit secrets management (no hardcoded API keys).",
+            "Module 6 - Streamlit Portal & Deploy (frontend/streamlit_app.py, shim at app/streamlit_app.py): "
+            "Responsive section-based UI with fixed top navigation, mobile drawer menu, drag-and-drop "
+            "50 MB uploader, auto-build FAISS fallback, and Streamlit secrets management (no hardcoded API keys).",
             "Stretch Goals Included: (1) Conversation memory for follow-up mentor questions, "
-            "(2) Inline & expandable source citations showing exact job/note references, and "
-            "(3) Full 'Rewrite my resume for this job' tailored Markdown resume download.",
+            "(2) Inline & expandable source citations showing exact job/note references, "
+            "(3) Real-time streaming mentor replies with disk caching, and "
+            "(4) Full 'Rewrite my resume for this job' tailored Markdown resume download.",
         ],
     ),
     (
@@ -76,9 +77,9 @@ REPORT_SECTIONS: list[tuple[str, list[str]]] = [
             "Job Corpus (data_seed/jobs/jobs.csv): 68 curated Naukri/LinkedIn-style job postings across "
             "Data Analytics, Data Science, GenAI/LLM, Software Engineering, Cloud/DevOps, QA, Business "
             "Analysis, Cybersecurity, Mobile, and UI/UX. Users can drop any Kaggle CSV into data/jobs/.",
-            "Career Notes (data_seed/career_notes/*.md): 8 focused guides covering Data Analyst roadmap, "
+            "Career Notes (data_seed/career_notes/*.md): 9 focused guides covering Data Analyst roadmap, "
             "GenAI/LLM engineering, Software Engineering fresher prep, ML/DS roadmap, ATS resume writing, "
-            "STAR interview prep, career switching playbook, and Cloud/DevOps fundamentals.",
+            "Harvard/ATS resume formatting, STAR interview prep, career switching playbook, and Cloud/DevOps fundamentals.",
             "Sample Resumes (data_seed/resumes/): 3 synthetic student resumes (PDF & DOCX) for testing.",
         ],
     ),
@@ -86,7 +87,7 @@ REPORT_SECTIONS: list[tuple[str, list[str]]] = [
         "4. Security & API Key Hygiene",
         [
             "Zero API keys are hardcoded or committed anywhere in the codebase.",
-            "src/config.py resolves GEMINI_API_KEY from environment variables (.env locally) and "
+            "backend/config.py resolves GEMINI_API_KEY from environment variables (.env locally) and "
             "st.secrets (Streamlit Community Cloud).",
             ".gitignore explicitly excludes .env, .streamlit/secrets.toml, vectorstore/*, and cache files.",
         ],
@@ -94,20 +95,23 @@ REPORT_SECTIONS: list[tuple[str, list[str]]] = [
     (
         "5. Evaluation Summary",
         [
-            "Automated evaluation lives in src/evaluate.py and writes detailed metrics to "
+            "Automated evaluation lives in backend/evaluate.py and writes detailed metrics to "
             "reports/answer_quality.md covering: (a) Guardrails safety & scope accuracy, "
             "(b) FAISS Hit Rate@5 retrieval relevance, (c) Mentor grounding & citation checks, "
             "(d) Out-of-corpus hallucination refusal checks, and (e) v1 basic vs v2 structured prompt "
             "comparison for CV improvement.",
-            "See reports/answer_quality.md for the full per-test breakdown table.",
+            "Offline guardrails evaluation achieved 11 / 11 (100.0%) passed. Automated pytest suite "
+            "covers parser validation, guardrails, resume builder, ATS analyzer, LaTeX export, and "
+            "secret-leak checks (21 tests passing). See reports/answer_quality.md for full details.",
         ],
     ),
     (
         "6. What Worked, Limitations & Future Scope",
         [
             "What Worked: Strict Pydantic JSON validation with retry eliminated malformed parser outputs; "
-            "separating jobs_faiss and mentor_faiss kept matching crisp and RAG grounding focused; "
-            "two-stage guardrails reliably blocked prompt injection and off-topic requests at zero token cost.",
+            "clean frontend/ and backend/ separation simplified maintenance; separating jobs_faiss and "
+            "mentor_faiss (with vector reuse) reduced embedding quota pressure; two-stage guardrails "
+            "reliably blocked prompt injection and off-topic requests at zero token cost.",
             "Limitations: Default seed corpus has 68 curated roles rather than tens of thousands of Kaggle "
             "rows; scanned image PDFs require OCR preprocessing before text extraction; API latency "
             "depends on external Gemini quota.",
@@ -231,6 +235,30 @@ def _write_minimal_multipage_pdf(path: Path) -> None:
     path.write_bytes(bytes(pdf))
 
 
+def _format_reportlab_paragraph(text: str) -> str:
+    from xml.sax.saxutils import escape
+    import re
+
+    escaped = escape(text)
+    if ": " in text:
+        label, value = text.split(": ", 1)
+        if label in {
+            "Project Title",
+            "Student Name",
+            "Roll Number",
+            "Department",
+            "Report Date",
+            "GitHub Repository",
+            "Streamlit Live URL",
+        }:
+            escaped = f"<b>{escape(label)}:</b> {escape(value)}"
+    return re.sub(
+        r"(https?://[^\s<]+)",
+        r'<a href="\1" color="#1D4ED8"><u>\1</u></a>',
+        escaped,
+    )
+
+
 def build_report_pdf() -> Path:
     REPORTS_DIR.mkdir(parents=True, exist_ok=True)
     try:
@@ -238,38 +266,67 @@ def build_report_pdf() -> Path:
         from reportlab.lib.pagesizes import letter
         from reportlab.lib.styles import ParagraphStyle, getSampleStyleSheet
         from reportlab.lib.units import inch
-        from reportlab.platypus import HRFlowable, Paragraph, SimpleDocTemplate, Spacer
+        from reportlab.platypus import HRFlowable, Paragraph, SimpleDocTemplate, Spacer, Table, TableStyle
 
         doc = SimpleDocTemplate(
             str(FINAL_REPORT_PDF),
             pagesize=letter,
             leftMargin=0.7 * inch,
             rightMargin=0.7 * inch,
-            topMargin=0.65 * inch,
-            bottomMargin=0.65 * inch,
+            topMargin=0.6 * inch,
+            bottomMargin=0.6 * inch,
         )
         styles = getSampleStyleSheet()
         title_s = ParagraphStyle(
-            "TitleS", parent=styles["Heading1"], fontSize=20, textColor=HexColor("#3B0764"), spaceAfter=4
+            "TitleS", parent=styles["Heading1"], fontSize=19, textColor=HexColor("#0F172A"), spaceAfter=4
         )
         sub_s = ParagraphStyle(
-            "SubS", parent=styles["Normal"], fontSize=11, textColor=HexColor("#5B21B6"), spaceAfter=10
+            "SubS", parent=styles["Normal"], fontSize=10.5, textColor=HexColor("#334155"), spaceAfter=8
         )
         h_s = ParagraphStyle(
-            "HS", parent=styles["Heading2"], fontSize=12, textColor=HexColor("#3B0764"), spaceBefore=12, spaceAfter=5
+            "HS", parent=styles["Heading2"], fontSize=11.8, textColor=HexColor("#0F172A"), spaceBefore=10, spaceAfter=4
         )
-        b_s = ParagraphStyle("BS", parent=styles["Normal"], fontSize=9.8, leading=14, spaceAfter=5)
+        b_s = ParagraphStyle("BS", parent=styles["Normal"], fontSize=9.6, leading=13.6, spaceAfter=4, textColor=HexColor("#1E293B"))
 
         story = [
-            Paragraph("SmartHire GenAI — Capstone Final Report", title_s),
-            Paragraph("Resume Matching &amp; AI Career Mentor (LLM APIs · Embeddings · FAISS · RAG · LangChain · Streamlit)", sub_s),
-            HRFlowable(width="100%", thickness=1.5, color=HexColor("#5B21B6"), spaceAfter=8),
+            Paragraph("SmartHire GenAI &mdash; Capstone Final Report", title_s),
+            Paragraph(
+                "Resume Matching &amp; AI Career Mentor (LLM APIs &middot; Embeddings &middot; FAISS &middot; RAG &middot; LangChain &middot; Streamlit)",
+                sub_s,
+            ),
+            HRFlowable(width="100%", thickness=1.5, color=HexColor("#0F172A"), spaceAfter=8),
         ]
         for heading, paras in REPORT_SECTIONS:
             story.append(Paragraph(heading, h_s))
-            for p in paras:
-                story.append(Paragraph(p, b_s))
-            story.append(Spacer(1, 3))
+            if heading == "Project Metadata":
+                rows = []
+                for p in paras:
+                    k, v = p.split(": ", 1)
+                    rows.append([
+                        Paragraph(f"<b>{k}</b>", b_s),
+                        Paragraph(_format_reportlab_paragraph(v), b_s),
+                    ])
+                meta_tbl = Table(rows, colWidths=[1.65 * inch, 5.45 * inch])
+                meta_tbl.setStyle(
+                    TableStyle(
+                        [
+                            ("BACKGROUND", (0, 0), (-1, -1), HexColor("#F8FAFC")),
+                            ("BOX", (0, 0), (-1, -1), 0.75, HexColor("#CBD5E1")),
+                            ("INNERGRID", (0, 0), (-1, -1), 0.4, HexColor("#E2E8F0")),
+                            ("VALIGN", (0, 0), (-1, -1), "MIDDLE"),
+                            ("TOPPADDING", (0, 0), (-1, -1), 4),
+                            ("BOTTOMPADDING", (0, 0), (-1, -1), 4),
+                            ("LEFTPADDING", (0, 0), (-1, -1), 8),
+                            ("RIGHTPADDING", (0, 0), (-1, -1), 8),
+                        ]
+                    )
+                )
+                story.append(meta_tbl)
+                story.append(Spacer(1, 4))
+            else:
+                for p in paras:
+                    story.append(Paragraph(_format_reportlab_paragraph(p), b_s))
+                story.append(Spacer(1, 2))
         doc.build(story)
     except Exception:
         _write_minimal_multipage_pdf(FINAL_REPORT_PDF)

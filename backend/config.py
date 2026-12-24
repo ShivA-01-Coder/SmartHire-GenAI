@@ -15,7 +15,7 @@ from typing import Optional
 
 from dotenv import dotenv_values, load_dotenv
 
-# Project root (parent of `src/`)
+# Project root (parent of `backend/`)
 BASE_DIR: Path = Path(__file__).resolve().parent.parent
 
 # Load local `.env` if present (does not override already-set env vars)

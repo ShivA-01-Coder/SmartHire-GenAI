@@ -13,9 +13,9 @@ from __future__ import annotations
 import re
 from dataclasses import dataclass, field
 
-from src.llm import extract_response_text, get_llm
-from src.parsing.resume_parser import ResumeProfile
-from src.safety.guardrails import check_input_safety
+from backend.llm import extract_response_text, get_llm
+from backend.parsing.resume_parser import ResumeProfile
+from backend.safety.guardrails import check_input_safety
 
 # Weak passive bullet openers to flag (Resume-Matcher critic style)
 _WEAK_OPENERS: tuple[str, ...] = (

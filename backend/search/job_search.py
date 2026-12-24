@@ -6,8 +6,8 @@ import datetime as dt
 from dataclasses import dataclass
 from typing import Optional
 
-from src.parsing.resume_parser import ResumeProfile
-from src.search.embed import load_jobs_dataframe, load_jobs_faiss
+from backend.parsing.resume_parser import ResumeProfile
+from backend.search.embed import load_jobs_dataframe, load_jobs_faiss
 
 
 @dataclass

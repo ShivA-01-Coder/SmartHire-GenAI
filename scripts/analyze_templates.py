@@ -4,7 +4,7 @@ Modes:
 1. Default (no files in `data/raw_templates/`):
    Creates 43 distinct, curated resume templates (`T01`–`T43`) across 5 layout
    families in `data_seed/resume_templates/catalog.json` + crisp PNG thumbnails
-   in `assets/template_previews/T01.png` .. `T43.png` using dummy student data.
+   in `frontend/assets/template_previews/T01.png` .. `T43.png` using dummy student data.
 2. Ingestion (`python scripts/analyze_templates.py --from-raw`):
    Scans `data/raw_templates/` for `.docx`, `.pdf`, `.png`, `.jpg`, `.jpeg` files,
    detects style/palette/sections, strips original personal info (emails, phones,
@@ -28,7 +28,7 @@ RAW_TEMPLATES_DIR = ROOT / "data" / "raw_templates"
 CATALOG_DIR = ROOT / "data_seed" / "resume_templates"
 CATALOG_JSON = CATALOG_DIR / "catalog.json"
 SANITIZED_DOCX_DIR = CATALOG_DIR / "docx"
-PREVIEWS_DIR = ROOT / "assets" / "template_previews"
+PREVIEWS_DIR = ROOT / "frontend" / "assets" / "template_previews"
 
 # 43 distinct, curated templates covering popular ATS, fresher, tech, modern & executive layouts
 _CURATED_SPECS: list[tuple[str, str, str, str, str, str, list[str]]] = [
@@ -490,7 +490,7 @@ def generate_curated_catalog() -> list[dict]:
     catalog: list[dict] = []
     for idx, (name, cat, layout, primary, accent, font_fam, opt_fields) in enumerate(_CURATED_SPECS, start=1):
         tid = f"T{idx:02d}"
-        preview_rel = f"assets/template_previews/{tid}.png"
+        preview_rel = f"frontend/assets/template_previews/{tid}.png"
         meta = {
             "template_id": tid,
             "name": name,
@@ -578,7 +578,7 @@ def ingest_raw_templates(ats_friendly: bool = True) -> list[dict]:
             desc = f"Imported from {ext.upper()} template and sanitized with placeholders."
 
         clean_name = re.sub(r"[_-]+", " ", path.stem).strip().title()
-        preview_rel = f"assets/template_previews/{tid}.png"
+        preview_rel = f"frontend/assets/template_previews/{tid}.png"
 
         meta = {
             "template_id": tid,

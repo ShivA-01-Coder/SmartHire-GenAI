@@ -9,7 +9,7 @@ from typing import BinaryIO, Union
 from langchain_core.documents import Document
 from langchain_text_splitters import RecursiveCharacterTextSplitter
 
-from src.config import get_chunk_overlap, get_chunk_size
+from backend.config import get_chunk_overlap, get_chunk_size
 
 
 def extract_text_from_pdf(source: Union[Path, str, BinaryIO, bytes]) -> str:

@@ -13,7 +13,7 @@ if str(ROOT) not in sys.path:
 from docx import Document
 from pypdf import PdfReader
 
-from src.generate.resume_builder import (
+from backend.generate.resume_builder import (
     build_resume_docx,
     build_resume_pdf,
     default_form_data,
@@ -21,7 +21,7 @@ from src.generate.resume_builder import (
     prefill_from_profile,
     render_resume_html_preview,
 )
-from src.parsing.resume_parser import EducationItem, ExperienceItem, ProjectItem, ResumeProfile
+from backend.parsing.resume_parser import EducationItem, ExperienceItem, ProjectItem, ResumeProfile
 
 
 def _sample_form() -> dict:

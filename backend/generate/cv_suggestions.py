@@ -6,14 +6,14 @@ from typing import Optional
 
 from pydantic import BaseModel, Field
 
-from src.generate.prompts import (
+from backend.generate.prompts import (
     CV_IMPROVEMENT_PROMPT_V1_BASIC,
     CV_IMPROVEMENT_PROMPT_V2_STRUCTURED,
     TAILORED_RESUME_REWRITE_PROMPT,
 )
-from src.llm import extract_response_text, get_llm, make_cache_key, read_cache, write_cache
-from src.parsing.resume_parser import ResumeProfile, extract_json_object
-from src.safety.guardrails import check_input_safety
+from backend.llm import extract_response_text, get_llm, make_cache_key, read_cache, write_cache
+from backend.parsing.resume_parser import ResumeProfile, extract_json_object
+from backend.safety.guardrails import check_input_safety
 
 
 class MissingSkillAdvice(BaseModel):

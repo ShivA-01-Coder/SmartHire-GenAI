@@ -13,7 +13,7 @@ ROOT = Path(__file__).resolve().parent.parent
 if str(ROOT) not in sys.path:
     sys.path.insert(0, str(ROOT))
 
-from src.config import (
+from backend.config import (
     BASE_DIR,
     FINAL_REPORT_PDF,
     SEED_CAREER_NOTES_DIR,
@@ -21,10 +21,10 @@ from src.config import (
     SEED_RESUMES_DIR,
     has_valid_api_key,
 )
-from src.parsing.loader import chunk_text, load_markdown_notes, load_resume_text
-from src.parsing.resume_parser import ResumeProfile, extract_json_object, validate_resume_json
-from src.safety.guardrails import check_input_safety, mask_sensitive_pii
-from src.search.job_search import compute_skill_overlap, distance_to_score, parse_skills_list
+from backend.parsing.loader import chunk_text, load_markdown_notes, load_resume_text
+from backend.parsing.resume_parser import ResumeProfile, extract_json_object, validate_resume_json
+from backend.safety.guardrails import check_input_safety, mask_sensitive_pii
+from backend.search.job_search import compute_skill_overlap, distance_to_score, parse_skills_list
 
 
 def test_seed_jobs_csv_integrity() -> None:
@@ -141,7 +141,7 @@ def test_notebooks_valid_json_structure() -> None:
 def test_no_hardcoded_api_keys_in_repo() -> None:
     # Ensure no Google Gemini keys (AIzaSy* or AQ.Ab*) exist in tracked source/templates
     blocked_prefixes = ("AIzaSy", "AQ.Ab")
-    for folder in ("src", "app", "scripts", "notebooks"):
+    for folder in ("backend", "app", "scripts", "notebooks"):
         for file_path in (BASE_DIR / folder).rglob("*"):
             if file_path.is_file() and file_path.suffix in {".py", ".ipynb"}:
                 content = file_path.read_text(encoding="utf-8", errors="ignore")

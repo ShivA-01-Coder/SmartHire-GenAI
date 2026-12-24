@@ -9,9 +9,9 @@ ROOT = Path(__file__).resolve().parent.parent
 if str(ROOT) not in sys.path:
     sys.path.insert(0, str(ROOT))
 
-from src.generate.ats_analyzer import compare_resume_to_jd_keywords, compute_ats_score, extract_jd_keywords
-from src.generate.resume_builder import build_resume_latex, default_form_data, load_template_catalog
-from src.parsing.resume_parser import ResumeProfile
+from backend.generate.ats_analyzer import compare_resume_to_jd_keywords, compute_ats_score, extract_jd_keywords
+from backend.generate.resume_builder import build_resume_latex, default_form_data, load_template_catalog
+from backend.parsing.resume_parser import ResumeProfile
 
 
 def test_ats_score_flags_weak_openers_and_rewards_strong_resume() -> None:

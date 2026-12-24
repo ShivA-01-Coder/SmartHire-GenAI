@@ -15,11 +15,11 @@ from typing import Iterator, Optional
 
 from langchain_core.messages import HumanMessage, SystemMessage
 
-from src.config import get_rag_top_k
-from src.generate.prompts import MENTOR_RAG_SYSTEM_PROMPT, MENTOR_RAG_USER_PROMPT
-from src.llm import extract_response_text, get_llm, make_cache_key, read_cache, write_cache
-from src.safety.guardrails import check_input_safety
-from src.search.embed import load_mentor_faiss
+from backend.config import get_rag_top_k
+from backend.generate.prompts import MENTOR_RAG_SYSTEM_PROMPT, MENTOR_RAG_USER_PROMPT
+from backend.llm import extract_response_text, get_llm, make_cache_key, read_cache, write_cache
+from backend.safety.guardrails import check_input_safety
+from backend.search.embed import load_mentor_faiss
 
 _GREETINGS = {
     "hi",

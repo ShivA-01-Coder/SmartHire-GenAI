@@ -14,7 +14,7 @@ ROOT = Path(__file__).resolve().parent.parent
 if str(ROOT) not in sys.path:
     sys.path.insert(0, str(ROOT))
 
-from src.config import SEED_JOBS_CSV, SEED_RESUMES_DIR
+from backend.config import SEED_JOBS_CSV, SEED_RESUMES_DIR
 
 ARJUN_DATA_ANALYST = {
     "filename": "arjun_data_analyst.pdf",

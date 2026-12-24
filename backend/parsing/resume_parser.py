@@ -8,10 +8,10 @@ from typing import Optional
 
 from pydantic import BaseModel, Field, ValidationError
 
-from src.generate.prompts import RESUME_PARSER_PROMPT
-from src.llm import extract_response_text, get_llm, make_cache_key, read_cache, write_cache
-from src.parsing.loader import chunk_text
-from src.safety.guardrails import check_input_safety
+from backend.generate.prompts import RESUME_PARSER_PROMPT
+from backend.llm import extract_response_text, get_llm, make_cache_key, read_cache, write_cache
+from backend.parsing.loader import chunk_text
+from backend.safety.guardrails import check_input_safety
 
 
 class ExperienceItem(BaseModel):

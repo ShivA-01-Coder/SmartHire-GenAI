@@ -29,7 +29,7 @@
     "optional_fields": [
       "certifications"
     ],
-    "preview_image": "assets/template_previews/T01.png",
+    "preview_image": "frontend/assets/template_previews/T01.png",
     "description": "ATS Minimal layout using ats single structure with Helvetica typography."
   },
   {
@@ -62,7 +62,7 @@
     "optional_fields": [
       "certifications"
     ],
-    "preview_image": "assets/template_previews/T02.png",
+    "preview_image": "frontend/assets/template_previews/T02.png",
     "description": "ATS Minimal layout using ats single structure with Helvetica typography."
   },
   {
@@ -97,7 +97,7 @@
       "certifications",
       "achievements"
     ],
-    "preview_image": "assets/template_previews/T03.png",
+    "preview_image": "frontend/assets/template_previews/T03.png",
     "description": "ATS Minimal layout using ats single structure with Times-Roman typography."
   },
   {
@@ -127,7 +127,7 @@
       "projects"
     ],
     "optional_fields": [],
-    "preview_image": "assets/template_previews/T04.png",
+    "preview_image": "frontend/assets/template_previews/T04.png",
     "description": "ATS Minimal layout using ats single structure with Helvetica typography."
   },
   {
@@ -162,7 +162,7 @@
       "certifications",
       "languages"
     ],
-    "preview_image": "assets/template_previews/T05.png",
+    "preview_image": "frontend/assets/template_previews/T05.png",
     "description": "ATS Minimal layout using ats single structure with Helvetica typography."
   },
   {
@@ -195,7 +195,7 @@
     "optional_fields": [
       "achievements"
     ],
-    "preview_image": "assets/template_previews/T06.png",
+    "preview_image": "frontend/assets/template_previews/T06.png",
     "description": "ATS Minimal layout using ats single structure with Helvetica typography."
   },
   {
@@ -230,7 +230,7 @@
       "certifications",
       "languages"
     ],
-    "preview_image": "assets/template_previews/T07.png",
+    "preview_image": "frontend/assets/template_previews/T07.png",
     "description": "ATS Minimal layout using ats single structure with Times-Roman typography."
   },
   {
@@ -263,7 +263,7 @@
     "optional_fields": [
       "certifications"
     ],
-    "preview_image": "assets/template_previews/T08.png",
+    "preview_image": "frontend/assets/template_previews/T08.png",
     "description": "ATS Minimal layout using ats single structure with Helvetica typography."
   },
   {
@@ -296,7 +296,7 @@
     "optional_fields": [
       "certifications"
     ],
-    "preview_image": "assets/template_previews/T09.png",
+    "preview_image": "frontend/assets/template_previews/T09.png",
     "description": "ATS Minimal layout using ats single structure with Courier typography."
   },
   {
@@ -329,7 +329,7 @@
     "optional_fields": [
       "certifications"
     ],
-    "preview_image": "assets/template_previews/T10.png",
+    "preview_image": "frontend/assets/template_previews/T10.png",
     "description": "Modern Header layout using modern banner structure with Helvetica typography."
   },
   {
@@ -364,7 +364,7 @@
       "certifications",
       "languages"
     ],
-    "preview_image": "assets/template_previews/T11.png",
+    "preview_image": "frontend/assets/template_previews/T11.png",
     "description": "Modern Header layout using modern banner structure with Helvetica typography."
   },
   {
@@ -397,7 +397,7 @@
     "optional_fields": [
       "achievements"
     ],
-    "preview_image": "assets/template_previews/T12.png",
+    "preview_image": "frontend/assets/template_previews/T12.png",
     "description": "Modern Header layout using modern banner structure with Helvetica typography."
   },
   {
@@ -430,7 +430,7 @@
     "optional_fields": [
       "certifications"
     ],
-    "preview_image": "assets/template_previews/T13.png",
+    "preview_image": "frontend/assets/template_previews/T13.png",
     "description": "Modern Header layout using modern banner structure with Helvetica typography."
   },
   {
@@ -465,7 +465,7 @@
       "certifications",
       "achievements"
     ],
-    "preview_image": "assets/template_previews/T14.png",
+    "preview_image": "frontend/assets/template_previews/T14.png",
     "description": "Modern Header layout using modern banner structure with Helvetica typography."
   },
   {
@@ -498,7 +498,7 @@
     "optional_fields": [
       "certifications"
     ],
-    "preview_image": "assets/template_previews/T15.png",
+    "preview_image": "frontend/assets/template_previews/T15.png",
     "description": "Modern Header layout using modern banner structure with Times-Roman typography."
   },
   {
@@ -531,7 +531,7 @@
     "optional_fields": [
       "certifications"
     ],
-    "preview_image": "assets/template_previews/T16.png",
+    "preview_image": "frontend/assets/template_previews/T16.png",
     "description": "Modern Header layout using modern banner structure with Helvetica typography."
   },
   {
@@ -566,7 +566,7 @@
       "achievements",
       "languages"
     ],
-    "preview_image": "assets/template_previews/T17.png",
+    "preview_image": "frontend/assets/template_previews/T17.png",
     "description": "Modern Header layout using modern banner structure with Helvetica typography."
   },
   {
@@ -599,7 +599,7 @@
     "optional_fields": [
       "certifications"
     ],
-    "preview_image": "assets/template_previews/T18.png",
+    "preview_image": "frontend/assets/template_previews/T18.png",
     "description": "Modern Header layout using modern banner structure with Helvetica typography."
   },
   {
@@ -634,7 +634,7 @@
       "certifications",
       "languages"
     ],
-    "preview_image": "assets/template_previews/T19.png",
+    "preview_image": "frontend/assets/template_previews/T19.png",
     "description": "Two-Column layout using two col left structure with Helvetica typography."
   },
   {
@@ -667,7 +667,7 @@
     "optional_fields": [
       "languages"
     ],
-    "preview_image": "assets/template_previews/T20.png",
+    "preview_image": "frontend/assets/template_previews/T20.png",
     "description": "Two-Column layout using two col left structure with Helvetica typography."
   },
   {
@@ -702,7 +702,7 @@
       "certifications",
       "achievements"
     ],
-    "preview_image": "assets/template_previews/T21.png",
+    "preview_image": "frontend/assets/template_previews/T21.png",
     "description": "Two-Column layout using two col left structure with Helvetica typography."
   },
   {
@@ -735,7 +735,7 @@
     "optional_fields": [
       "certifications"
     ],
-    "preview_image": "assets/template_previews/T22.png",
+    "preview_image": "frontend/assets/template_previews/T22.png",
     "description": "Two-Column layout using two col left structure with Helvetica typography."
   },
   {
@@ -768,7 +768,7 @@
     "optional_fields": [
       "languages"
     ],
-    "preview_image": "assets/template_previews/T23.png",
+    "preview_image": "frontend/assets/template_previews/T23.png",
     "description": "Two-Column layout using two col left structure with Helvetica typography."
   },
   {
@@ -803,7 +803,7 @@
       "certifications",
       "languages"
     ],
-    "preview_image": "assets/template_previews/T24.png",
+    "preview_image": "frontend/assets/template_previews/T24.png",
     "description": "Two-Column layout using two col left structure with Helvetica typography."
   },
   {
@@ -836,7 +836,7 @@
     "optional_fields": [
       "achievements"
     ],
-    "preview_image": "assets/template_previews/T25.png",
+    "preview_image": "frontend/assets/template_previews/T25.png",
     "description": "Two-Column layout using two col left structure with Helvetica typography."
   },
   {
@@ -871,7 +871,7 @@
       "certifications",
       "languages"
     ],
-    "preview_image": "assets/template_previews/T26.png",
+    "preview_image": "frontend/assets/template_previews/T26.png",
     "description": "Two-Column layout using two col left structure with Helvetica typography."
   },
   {
@@ -904,7 +904,7 @@
     "optional_fields": [
       "languages"
     ],
-    "preview_image": "assets/template_previews/T27.png",
+    "preview_image": "frontend/assets/template_previews/T27.png",
     "description": "Two-Column layout using two col right structure with Times-Roman typography."
   },
   {
@@ -937,7 +937,7 @@
     "optional_fields": [
       "certifications"
     ],
-    "preview_image": "assets/template_previews/T28.png",
+    "preview_image": "frontend/assets/template_previews/T28.png",
     "description": "Two-Column layout using two col right structure with Helvetica typography."
   },
   {
@@ -972,7 +972,7 @@
       "certifications",
       "languages"
     ],
-    "preview_image": "assets/template_previews/T29.png",
+    "preview_image": "frontend/assets/template_previews/T29.png",
     "description": "Two-Column layout using two col right structure with Helvetica typography."
   },
   {
@@ -1005,7 +1005,7 @@
     "optional_fields": [
       "achievements"
     ],
-    "preview_image": "assets/template_previews/T30.png",
+    "preview_image": "frontend/assets/template_previews/T30.png",
     "description": "Two-Column layout using two col right structure with Helvetica typography."
   },
   {
@@ -1040,7 +1040,7 @@
       "certifications",
       "achievements"
     ],
-    "preview_image": "assets/template_previews/T31.png",
+    "preview_image": "frontend/assets/template_previews/T31.png",
     "description": "Executive layout using executive split structure with Times-Roman typography."
   },
   {
@@ -1075,7 +1075,7 @@
       "achievements",
       "languages"
     ],
-    "preview_image": "assets/template_previews/T32.png",
+    "preview_image": "frontend/assets/template_previews/T32.png",
     "description": "Executive layout using executive split structure with Times-Roman typography."
   },
   {
@@ -1108,7 +1108,7 @@
     "optional_fields": [
       "certifications"
     ],
-    "preview_image": "assets/template_previews/T33.png",
+    "preview_image": "frontend/assets/template_previews/T33.png",
     "description": "Executive layout using executive split structure with Times-Roman typography."
   },
   {
@@ -1141,7 +1141,7 @@
     "optional_fields": [
       "achievements"
     ],
-    "preview_image": "assets/template_previews/T34.png",
+    "preview_image": "frontend/assets/template_previews/T34.png",
     "description": "Executive layout using executive split structure with Times-Roman typography."
   },
   {
@@ -1176,7 +1176,7 @@
       "certifications",
       "languages"
     ],
-    "preview_image": "assets/template_previews/T35.png",
+    "preview_image": "frontend/assets/template_previews/T35.png",
     "description": "Executive layout using executive split structure with Helvetica typography."
   },
   {
@@ -1211,7 +1211,7 @@
       "certifications",
       "achievements"
     ],
-    "preview_image": "assets/template_previews/T36.png",
+    "preview_image": "frontend/assets/template_previews/T36.png",
     "description": "Fresher & Tech layout using modern banner structure with Helvetica typography."
   },
   {
@@ -1244,7 +1244,7 @@
     "optional_fields": [
       "achievements"
     ],
-    "preview_image": "assets/template_previews/T37.png",
+    "preview_image": "frontend/assets/template_previews/T37.png",
     "description": "Fresher & Tech layout using ats single structure with Helvetica typography."
   },
   {
@@ -1277,7 +1277,7 @@
     "optional_fields": [
       "certifications"
     ],
-    "preview_image": "assets/template_previews/T38.png",
+    "preview_image": "frontend/assets/template_previews/T38.png",
     "description": "Fresher & Tech layout using two col left structure with Helvetica typography."
   },
   {
@@ -1312,7 +1312,7 @@
       "certifications",
       "achievements"
     ],
-    "preview_image": "assets/template_previews/T39.png",
+    "preview_image": "frontend/assets/template_previews/T39.png",
     "description": "Fresher & Tech layout using modern banner structure with Helvetica typography."
   },
   {
@@ -1345,7 +1345,7 @@
     "optional_fields": [
       "certifications"
     ],
-    "preview_image": "assets/template_previews/T40.png",
+    "preview_image": "frontend/assets/template_previews/T40.png",
     "description": "Fresher & Tech layout using two col right structure with Helvetica typography."
   },
   {
@@ -1380,7 +1380,7 @@
       "achievements",
       "languages"
     ],
-    "preview_image": "assets/template_previews/T41.png",
+    "preview_image": "frontend/assets/template_previews/T41.png",
     "description": "Fresher & Tech layout using ats single structure with Helvetica typography."
   },
   {
@@ -1415,7 +1415,7 @@
       "certifications",
       "languages"
     ],
-    "preview_image": "assets/template_previews/T42.png",
+    "preview_image": "frontend/assets/template_previews/T42.png",
     "description": "Fresher & Tech layout using two col left structure with Helvetica typography."
   },
   {
@@ -1450,7 +1450,7 @@
       "certifications",
       "achievements"
     ],
-    "preview_image": "assets/template_previews/T43.png",
+    "preview_image": "frontend/assets/template_previews/T43.png",
     "description": "Fresher & Tech layout using executive split structure with Helvetica typography."
   }
 ]

@@ -8,7 +8,7 @@ from functools import lru_cache
 from pathlib import Path
 from typing import Any, Optional
 
-from src.config import (
+from backend.config import (
     CACHE_DIR,
     ensure_runtime_dirs,
     get_embedding_model_name,
